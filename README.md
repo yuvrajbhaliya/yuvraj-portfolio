@@ -1,0 +1,1 @@
+Upload all files and the assets folder to the root of your GitHub Pages repository. Enable Settings > Pages > Deploy from a branch > main > /(root). Project images are conceptual illustrations. The avatar is AI-stylized. Resume and contact details are public when deployed.
